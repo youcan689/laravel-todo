@@ -1,4 +1,5 @@
-# routes/web.php 用途說明
+Hello world
+2222
 
 - 用來定義瀏覽器端的路由：哪些 URL 會回應、要執行哪段程式（控制器或閉包）。
 - 這裡的路由預設套用 `web` middleware：支援 session、CSRF、防竄改 cookie 等，適合一般頁面或表單。
